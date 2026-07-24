@@ -40,7 +40,7 @@ const ContactList = () => {
                 </td>
                 <td className="border border-gray-300 p-2 text-center">
                   <button
-                   
+               
                     className="rounded bg-amber-300 px-3 py-1 text-xs font-semibold text-red-700 hover:bg-red-200 transition-colors"
                   >
                     Edit
@@ -55,6 +55,7 @@ const ContactList = () => {
         </table>
         <div className="mt-6 flex justify-center">
           <button
+            onClick={() => navigate("/")}
             className="rounded-lg bg-sky-100 px-5 py-2.5 text-sm font-semibold text-sky-700 shadow-sm transition-colors hover:bg-sky-200 focus:outline-none focus:ring-2 focus:ring-sky-500/50"
           >
             Go back

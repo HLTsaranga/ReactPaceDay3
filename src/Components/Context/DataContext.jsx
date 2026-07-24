@@ -12,9 +12,12 @@ export function DataProvider ({children}){
         setItems((prevItems) => prevItems.filter((item, index) => index !== id));
         return items;
     };
-    
+    const updateItem = (id) => {
+
+    }
+
 return(
-    <DataContext.Provider value={{items, addItem, deleteItem}}>
+    <DataContext.Provider value={{items, addItem, deleteItem, updateItem}}>
         {children}
     </DataContext.Provider>
 );
